@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FF Turbo Booster</string>
+    <string name="developer_name">बिशाल देवकोटा</string>
+    <string name="target_device_label">टेक्नो स्पार्क ८ (KG6K) · एन्ड्रोइड ११+</string>
+    <string name="notification_channel_name">गेमिङ सेसन स्थिति</string>
+    <string name="notification_channel_desc">सक्रिय हुँदा तपाईंको गेमिङ सेसन टाइमर देखाउँछ।</string>
+</resources>
